@@ -1,0 +1,8 @@
+{
+  "name": "Urban Wuaze",
+  "description": "Premium streetwear catalog, school trip collections, custom apparel studio, and group request platform for Urban Wuaze.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
